@@ -1,0 +1,9 @@
+# Locally compiled / extracted artifacts (generated on install)
+PotPlayerSubtitleGen.exe
+potplayer.ico
+config.json
+
+# Test & temporary outputs
+_test/
+*.srt
+*.log
